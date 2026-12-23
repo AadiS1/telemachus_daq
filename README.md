@@ -4,7 +4,7 @@ Custom STM32F401-based flight data acquisition (DAQ) board designed in **KiCad 1
 
 ## Schematic Preview
 
-<img alt="Telemachus DAQ Schematic" src="docs/schematic.svg" width="100%" />
+<img alt="Telemachus DAQ Schematic" src="docs/telemachus_daq_schematic.svg" width="100%" />
 
 ## Hardware Overview
 
@@ -38,7 +38,7 @@ Custom STM32F401-based flight data acquisition (DAQ) board designed in **KiCad 1
 ## Repository Structure
 
 - `Components/` — Custom symbols, footprints, and 3D models imported for the project
-- `docs/` — Schematic SVG export (`schematic.svg`) and documentation assets
+- `docs/` — SVG and PDF schematic exports
 - `telemachus_daq.kicad_pro` — KiCad project configuration and net classes
 - `telemachus_daq.kicad_sch` — Main hardware schematic
 - `telemachus_daq.kicad_pcb` — PCB layout file
