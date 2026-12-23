@@ -240,7 +240,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": ""
+      "sch_revision": "v0.3"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -260,7 +260,36 @@
     "equivalence_files": []
   },
   "erc": {
-    "erc_exclusions": [],
+    "erc_exclusions": [
+      [
+        "pin_to_pin|2451100|482600|d14ad608-dc30-4664-b0dd-1d29fbdd47c5|2230c20f-9dff-4593-979f-9df0aaafa4db|/4d6eab87-1eb8-4812-96a4-16a12b97369b|/4d6eab87-1eb8-4812-96a4-16a12b97369b|/4d6eab87-1eb8-4812-96a4-16a12b97369b",
+        ""
+      ],
+      [
+        "pin_to_pin|2451100|508000|c42b4a4e-9f66-47c5-89ca-f88ac2381fdb|2230c20f-9dff-4593-979f-9df0aaafa4db|/4d6eab87-1eb8-4812-96a4-16a12b97369b|/4d6eab87-1eb8-4812-96a4-16a12b97369b|/4d6eab87-1eb8-4812-96a4-16a12b97369b",
+        ""
+      ],
+      [
+        "pin_to_pin|342900|1638300|6b2ea92f-07e4-47bd-90b1-e9d30fdd04c0|a7da2628-2cf6-46f3-a956-edd150a372df|/4d6eab87-1eb8-4812-96a4-16a12b97369b|/4d6eab87-1eb8-4812-96a4-16a12b97369b|/4d6eab87-1eb8-4812-96a4-16a12b97369b",
+        ""
+      ],
+      [
+        "pin_to_pin|469900|939800|85c2da4a-8e1d-481a-996b-e020008b89e4|85c3610b-2ba7-412c-8f9f-7966be0f271c|/4d6eab87-1eb8-4812-96a4-16a12b97369b|/4d6eab87-1eb8-4812-96a4-16a12b97369b|/4d6eab87-1eb8-4812-96a4-16a12b97369b",
+        ""
+      ],
+      [
+        "pin_to_pin|469900|965200|85c3610b-2ba7-412c-8f9f-7966be0f271c|a7da2628-2cf6-46f3-a956-edd150a372df|/4d6eab87-1eb8-4812-96a4-16a12b97369b|/4d6eab87-1eb8-4812-96a4-16a12b97369b|/4d6eab87-1eb8-4812-96a4-16a12b97369b",
+        ""
+      ],
+      [
+        "pin_to_pin|533400|444500|ace79a59-8f80-489e-beee-a6f2b97164d8|a7da2628-2cf6-46f3-a956-edd150a372df|/4d6eab87-1eb8-4812-96a4-16a12b97369b|/4d6eab87-1eb8-4812-96a4-16a12b97369b|/4d6eab87-1eb8-4812-96a4-16a12b97369b",
+        ""
+      ],
+      [
+        "pin_to_pin|838200|546100|57ac9efd-3ad3-4bfc-b46f-182cc756c9f6|2230c20f-9dff-4593-979f-9df0aaafa4db|/4d6eab87-1eb8-4812-96a4-16a12b97369b|/4d6eab87-1eb8-4812-96a4-16a12b97369b|/4d6eab87-1eb8-4812-96a4-16a12b97369b",
+        ""
+      ]
+    ],
     "meta": {
       "version": 0
     },
@@ -633,34 +662,34 @@
           "show": true
         },
         {
-          "group_by": true,
+          "group_by": false,
           "label": "DNP",
           "name": "${DNP}",
-          "show": true
+          "show": false
         },
         {
-          "group_by": true,
+          "group_by": false,
           "label": "Exclude from BOM",
           "name": "${EXCLUDE_FROM_BOM}",
-          "show": true
+          "show": false
         },
         {
-          "group_by": true,
+          "group_by": false,
           "label": "Exclude from Board",
           "name": "${EXCLUDE_FROM_BOARD}",
-          "show": true
+          "show": false
         },
         {
-          "group_by": true,
+          "group_by": false,
           "label": "Exclude from Simulation",
           "name": "${EXCLUDE_FROM_SIM}",
-          "show": true
+          "show": false
         },
         {
-          "group_by": true,
+          "group_by": false,
           "label": "Exclude from Position Files",
           "name": "${EXCLUDE_FROM_POS_FILES}",
-          "show": true
+          "show": false
         },
         {
           "group_by": true,
@@ -672,7 +701,7 @@
           "group_by": false,
           "label": "Datasheet",
           "name": "Datasheet",
-          "show": true
+          "show": false
         },
         {
           "group_by": false,
@@ -739,14 +768,26 @@
           "label": "DATASHEET_URL",
           "name": "DATASHEET_URL",
           "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Sim.Pins",
+          "name": "Sim.Pins",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "LCSC",
+          "name": "LCSC",
+          "show": true
         }
       ],
       "filter_string": "",
       "group_symbols": true,
       "include_excluded_from_bom": true,
       "name": "",
-      "sort_asc": true,
-      "sort_field": "Reference"
+      "sort_asc": false,
+      "sort_field": "${EXCLUDE_FROM_BOM}"
     },
     "bus_aliases": {},
     "connection_grid_size": 50.0,
@@ -789,7 +830,7 @@
         "uuid": "4d6eab87-1eb8-4812-96a4-16a12b97369b"
       }
     ],
-    "used_designators": "U1-4,U6-7,#FLG1-3,R1-6,J1-4,D1,#PWR1-46,A1,C1-19",
+    "used_designators": "U1-4,U6-8,#FLG1-3,R1-6,J1-4,D1-5,#PWR1-53,A1,C1-19",
     "variants": []
   },
   "sheets": [
